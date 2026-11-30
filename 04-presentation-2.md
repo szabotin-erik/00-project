@@ -12,6 +12,11 @@ Projektazonosító: 2026-ST-03
 
 ## A specifikáció összefoglalása
 
+**Cél** Reprodukálható 2D-s szimulációs kőrnyezet kialakitása, amelyben MI ágensek egy vagy többrobotos feladatmegoldása, kommunikácioja vizsgálható. 
+**Folyamat** Többrobotos *kollaboratív* feladatmegoldás - a robotoknak dobozokat kell a cél mezőbe jutattniuk (húzás, tolás) össze dolgozva az akadályok kikerülésével emberi beavatkozás nélkül.
+
+ ---
+ 
 ## Fő felhasználói utak és követelmények
 
 ## Kezdeti technikai javaslat
