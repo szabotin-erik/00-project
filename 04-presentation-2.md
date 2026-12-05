@@ -23,6 +23,7 @@ project_outline: "[[00-project/01-project-outline]]"
 - A kapott üzenetre csak az a robot reagál amelyiknek szól (címzett)
 - Ha a címzett hatokörön kívűl van üzenet *továbbítása*
 - Az üzenetek és a csatorna naplózótt
+- **Üzenet felépítése:** feladó, cimzet, üzenet azonosító, max ugrásszám, tartalom
 
 ---
 
@@ -33,24 +34,32 @@ project_outline: "[[00-project/01-project-outline]]"
 ---
  
 ## Programozásí nyelv opciok
-<style scoped>
-table {
-  font-size: 16px;    
-  line-height: 1.2;     
-}
-th, td {
-  padding: 4px 8px;    
-}
-</style>
+
 | Opcio | Előny | Hátrány | Mikor jó |
 | --- | --- | --- | --- |
-|  Python | Gyors fejlesztés | Lassabb, ha nagyon sok ágenst vagy nagyon gyors futás kell | tanuló ágensek, kutatás, prototípusok |
-| JavaScript/TypeScript | Telepítés nélkül futatható, linkel megosztható, szép és interaktív szerkesztő | Az Rl eszköztár kicsi, LLM hívásokhoz back and kell | Ha a megjelenítés és az interaktívitás a fő szempont |
-| C# + Unity | Profi grafika, beépített RL támogatás | Bonyolult megvalósítás 2D-s megjelenítéshez tulzás | Ha 3D-s megjelenításre lenne szükség vagy fizikára |
+|  Python | Gyors fejlesztés, MI eszköztár | Lassabb, ha nagyon sok ágenst vagy nagyon gyors futás kell | tanuló ágensek, kutatás, prototípusok |
 
+---
+
+- **JavaScript/TypeScript:**  Telepítés nélkül futatható, linkel megosztható, szép és interaktív szerkesztő | Az RL eszköztár kicsi, LLM hívásokhoz backand kell | Ha a megjelenítés és az interaktívitás a fő szempont 
+- **C# + Unity:**  Profi grafika, beépített RL támogatás | Bonyolult megvalósítás 2D-s megjelenítéshez tulzás | Ha 3D-s megjelenításre lenne szükség vagy fizikára 
+- *LLM (Large Language Model, nagy nyelvi modell)
+- *RL (Reinforcement Learning, megerősítéses tanulás)
+
+---
 
 ## Kezdeti technikai javaslat
+- **Szimmuláció mag:** Phyton, PettingZoo szabványra épül - pályagenerálás, Szimuláció futatása, naplózás
+- **Megjelenítés:** 
+- *Pygame* valós idejű, Pálya konfigurálás
+- *Böngésző WebSocket* nem valós idejű, de megosztható
+- **Naplózás:** *Összegző fájl* A végén: sikeresség,megtett út, jutalom/büntetés, elküldött/kézbesített/továbbított üzenetek
+
+---
 
 ## A 2. félév megvalósítási terve
+- **Cél:** Müködőképes prototípus készítése 
+- **Kockázat/eldöntendő:** RL vagy LLM 
 
+---
 ## Nyitott kockázatok és következő lépések
