@@ -12,11 +12,11 @@ Projektazonosító: 2026-ST-03
 
 ## A specifikáció összefoglalása
 
-**Cél** Reprodukálható 2D-s szimulációs kőrnyezet kialakitása, amelyben MI ágensek egy vagy többrobotos feladatmegoldása, kommunikácioja vizsgálható. 
-**Folyamat** Többrobotos *kollaboratív* feladatmegoldás - a robotoknak dobozokat kell a cél mezőbe jutattniuk (húzás, tolás) össze dolgozva az akadályok kikerülésével emberi beavatkozás nélkül.
+**Cél:** Reprodukálható 2D-s szimulációs kőrnyezet kialakitása, amelyben MI ágensek egy vagy többrobotos feladatmegoldása, kommunikácioja vizsgálható. 
+**Folyamat:** Többrobotos *kollaboratív* feladatmegoldás - a robotoknak dobozokat kell a cél mezőbe jutattniuk (húzás, tolás) össze dolgozva az akadályok kikerülésével emberi beavatkozás nélkül.
 
  ---
- 
+
 **Kommunikáció modellje:**
 - A robotok hatokörön belül *minden* robotnak elküldik az üzenetet
 - A kapott üzenetre csak az a robot reagál amelyiknek szól (címzett)
@@ -25,8 +25,9 @@ Projektazonosító: 2026-ST-03
 
 ---
 
-**Prijekt harára:**
-Fizikai robotok és a kommunikáció zavarása nem része a projektnek.
+**Kötelező elemek:**
+- *Szimmulácios környezet:* Pálya generálás, robotok, akadályok, céll mező, mozgatható dobozok, kommunikációs csatorna
+- *Naplófile:* Megtett út, eltelt idő, jutalamk/büntető pontok, feladat sikeressége
 
 ---
  
