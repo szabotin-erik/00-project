@@ -35,7 +35,7 @@ project_outline: "[[00-project/01-project-outline]]"
 ## Programozásí nyelv opciok
 <div style="font-size: 0.7em;">
 | Opcio | Előny | Hátrány | Mikor jó |
-| --- | --- | --- | --- |
+| :--- | :--- | :--- | :--- |
 |  Python | Gyors fejlesztés | Lassabb, ha nagyon sok ágenst vagy nagyon gyors futás kell | tanuló ágensek, kutatás, prototípusok |
 | JavaScript/TypeScript | Telepítés nélkül futatható, linkel megosztható, szép és interaktív szerkesztő | Az Rl eszköztár kicsi, LLM hívásokhoz back and kell | Ha a megjelenítés és az interaktívitás a fő szempont |
 | C# + Unity | Profi grafika, beépített RL támogatás | Bonyolult megvalósítás 2D-s megjelenítéshez tulzás | Ha 3D-s megjelenításre lenne szükség vagy fizikára |
