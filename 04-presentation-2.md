@@ -17,6 +17,19 @@ Projektazonosító: 2026-ST-03
 
  ---
  
+**Kommunikáció modellje:**
+- A robotok hatokörön belül *minden* robotnak elküldik az üzenetet
+- A kapott üzenetre csak az a robot reagál amelyiknek szól (címzett)
+- Ha a címzett hatokörön kívűl van üzenet *továbbítása*
+- Az üzenetek és a csatorna naplózótt
+
+---
+
+**Prijekt harára:**
+Fizikai robotok és a kommunikáció zavarása nem része a projektnek.
+
+---
+ 
 ## Fő felhasználói utak és követelmények
 
 ## Kezdeti technikai javaslat
